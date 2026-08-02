@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    container_name: hdf-app
+    ports:
+      - "3000:3000"
+    volumes:
+      # 数据库持久化（宿主 ./backend/data ↔ 容器 /app/backend/data）
+      - ./backend/data:/app/backend/data
+      # 环境变量配置（只读挂载，避免密钥打进镜像）
+      - ./backend/.env:/app/backend/.env:ro
+    restart: unless-stopped

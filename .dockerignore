@@ -1,0 +1,12 @@
+node_modules
+**/node_modules
+dist
+**/dist
+.git
+*.log
+*.md
+docs/
+backend/data/
+backend/.env
+**/.env
+backend/scripts/
