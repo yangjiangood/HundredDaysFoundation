@@ -1,0 +1,32 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+frontend/dist/
+
+# 数据库文件（含用户数据，绝不提交）
+data/
+backend/data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# 环境变量（含密钥，绝不提交）
+.env
+**/.env
+.env.local
+.env.*.local
+
+# 日志
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
